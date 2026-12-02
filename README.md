@@ -4,6 +4,8 @@ Varioqub UI SDK allows is a solution from Yandex for managing a digital Product 
 
 ## Installation
 
+Varioqub UI requires iOS 15.0 or later. Add `VarioqubUI` to iOS targets only.
+
 ### Swift Package Manager
 
 #### Through Xcode:
@@ -18,7 +20,7 @@ Varioqub UI SDK allows is a solution from Yandex for managing a digital Product 
 
 ```swift
 dependencies: [
-    .package(url: "https://github.com/appmetrica/varioqub-sdk-ui-ios", from: "1.0.0"),
+    .package(url: "https://github.com/appmetrica/varioqub-sdk-ui-ios", from: "2.0.0"),
 ],
 ```
 
@@ -40,7 +42,7 @@ dependencies: [
 
 ```ruby
 target 'YourAppName' do
-    pod 'VarioqubUI', '~> 1.0.0'
+    pod 'VarioqubUI', '~> 2.0.0'
 end
 ```
 

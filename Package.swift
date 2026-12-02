@@ -18,7 +18,7 @@ func hasFile(_ path: String) -> Bool {
 let useRegistry = hasFile(".spm-use-registry") || false
 let useVarioqubLocal = hasFile(".spm-use-varioqub-local") || false
 
-let varioqubCurrentVersion: Version = "1.3.0"
+let varioqubCurrentVersion: Version = "2.0.0"
 
 struct ExternalDependency {
     let package: String
@@ -153,7 +153,6 @@ let package = Package(
     name: "VarioqubUI",
     platforms: [
         .iOS(.v15),
-        .tvOS(.v15),
     ],
     products: [
         .library(name: "VarioqubUI", targets: [Module.ui]),
