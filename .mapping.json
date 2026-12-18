@@ -26,6 +26,5 @@
   "Tests/VarioqubUITests/Mock/VarioqubInstanceMock.swift":"mobile/metrika/ios/varioqub-sdk/varioqub-ui/Tests/VarioqubUITests/Mock/VarioqubInstanceMock.swift",
   "Tests/VarioqubUITests/Mock/VarioqubUIWidgetApplicableMock.swift":"mobile/metrika/ios/varioqub-sdk/varioqub-ui/Tests/VarioqubUITests/Mock/VarioqubUIWidgetApplicableMock.swift",
   "Tests/VarioqubUITests/VarioqubUIInstanceTest.swift":"mobile/metrika/ios/varioqub-sdk/varioqub-ui/Tests/VarioqubUITests/VarioqubUIInstanceTest.swift",
-  "Tests/VarioqubUITests/VarioqubUIWidgetProcessorTest.swift":"mobile/metrika/ios/varioqub-sdk/varioqub-ui/Tests/VarioqubUITests/VarioqubUIWidgetProcessorTest.swift",
-  "VarioqubUI.podspec":"mobile/metrika/ios/varioqub-sdk/varioqub-ui/VarioqubUI.podspec"
+  "Tests/VarioqubUITests/VarioqubUIWidgetProcessorTest.swift":"mobile/metrika/ios/varioqub-sdk/varioqub-ui/Tests/VarioqubUITests/VarioqubUIWidgetProcessorTest.swift"
 }

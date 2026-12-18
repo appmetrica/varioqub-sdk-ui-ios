@@ -35,20 +35,6 @@ dependencies: [
 )
 ```
 
-### CocoaPods
-
-1. If you haven't set up CocoaPods, run `pod init` in your project directory.
-2. In your Podfile, add Varioqub UI dependencies:
-
-```ruby
-target 'YourAppName' do
-    pod 'VarioqubUI', '~> 2.0.0'
-end
-```
-
-3. Install the dependencies using `pod install`.
-4. Open your project in Xcode with the `.xcworkspace` file.
-
 ## Documentation
 
 You can find comprehensive integration details and instructions for installation, configuration, testing, and more in our [full documentation](https://yandex.com/support/varioqub-app/en/sdk/ios/integration-ui).
